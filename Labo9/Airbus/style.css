@@ -1,0 +1,125 @@
+body {
+    width: 95%;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0 auto;
+}
+*{
+    box-sizing: border-box;
+}
+.top{
+    height: 200px;
+    background-image: url("image/bgsky3.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: darkblue;
+    position: relative;
+}
+.top-titel{
+    font-size: 300%;
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+    padding: 20px 0 0 0;
+    margin: 0;
+    position:relative ;
+    z-index: 1;
+}
+.top-subtitel{
+    font-size: 240%;
+    font-weight: bold;
+    position: relative;
+    margin-top: 20px;
+    z-index: 1;
+}
+.top-image{
+    position: absolute;
+    right:250px;
+    bottom:60px;
+    z-index: 2;
+}
+.main{
+    width: 75%;
+    float: left;
+    padding-right:0;
+    background-color: white;
+    overflow: hidden;
+}
+.logo{
+    padding: 20px 30px 0 20px;
+    float: left;
+}
+.introduction{
+    color: black;
+    text-align:justify;
+    padding:20px 30px 20px 0;
+    overflow: hidden;
+}
+.introduction span{
+    color: blue;
+    font-weight: bold;
+    font-style: italic ;
+}
+.gallery{
+    background-color:#999999;
+    padding:20px 0 0 20px;
+    overflow: hidden;
+    clear: both;
+}
+.foto{
+    float: left;
+    background-color : white;
+    padding: 10px;
+    border: 1px dotted #999999;
+    margin-bottom: 20px;
+    margin-right: 20px;
+}
+.foto img {
+    display: block;
+    width: 180px;
+    height: 180px;
+}
+.news{
+    width:25%;
+    float: right;
+    background-color: #dddddd;
+    border: 1px solid #999999;
+}
+.news h2{
+    color: white;
+    text-align: center;
+    font-size: 120%;
+    background-color: blue;
+}
+.news p{
+    color: #666666;
+    font-size: 90%;
+    padding: 0 10px;
+}
+.bottom{
+    clear: both;
+    background-color: #666666;
+    color: white;
+    overflow:hidden;
+    line-height:2em;
+}
+.bottom-block{
+    float: left;
+    margin-left: 120px;
+}
+.bottom a{
+    color: white;
+}
+.bottom a:hover{
+    color: red;
+}
+.copyright{
+    clear: both;
+    color: black;
+    background-color: white;
+    text-align: center;
+}
+
+
+

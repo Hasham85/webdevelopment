@@ -5,27 +5,40 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="acc31c26-de22-4142-a626-b2364dcc0610" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Labo8/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht cocktail/image/background.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht cocktail/image/black.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht cocktail/image/blue.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht cocktail/image/chai.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht cocktail/image/cocktail.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht cocktail/image/cocktails.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht cocktail/image/green.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht cocktail/image/lightblue.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht cocktail/image/red.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht cocktail/image/yellow.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht cocktail/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht cocktail/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht lorem extra spatie/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht lorem extra spatie/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht lorem/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht lorem/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht4/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht4/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht5/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo8/opdracht5/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo10/Demo/bootstrapv6/default.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo10/Demo/bootstrapv6/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo10/Demo/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo10/Demo/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/A380Grond.JPG" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/Britischairways.JPG" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/abramovich.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/airbus_logo.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/bgsky1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/bgsky2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/bgsky3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/binnen1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/binnen2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/binnen3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/cockpit.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/indelucht.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/indelucht2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/pasagiers.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/qantas.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/tek.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/tekening.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/tekklein.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/image/transport.JPG" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Airbus/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Positioneren/image/flight1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Positioneren/image/flight2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Positioneren/image/flight3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Positioneren/image/flight4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Positioneren/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/Positioneren/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/demo/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/demo/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo9/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
@@ -81,7 +94,7 @@
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/iqbal/Documents/GitHub/webdevelopment/Labo8/demo2&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/iqbal/Documents/GitHub/webdevelopment/Labo9/Airbus/image&quot;,
     &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
@@ -94,18 +107,18 @@
 }</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo9\Airbus\image" />
+      <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo9\Positioneren\image" />
+      <recent name="C:\Users\iqbal\Downloads\TechCafe-startbestanden" />
       <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo8\demo2" />
       <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo7\Persoonlijke homepagina\image" />
-      <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo7\Persoonlijke homepagina\styles" />
-      <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo7\opdracht2\image" />
-      <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo6\opdracht6\image" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo9\Airbus\image" />
+      <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo10\Demo" />
+      <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo9\demo" />
       <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo8\opdracht cocktail\image" />
       <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo8\demo2\style" />
-      <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo8\demo2\image" />
-      <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo7\image" />
-      <recent name="C:\Users\iqbal\Documents\GitHub\webdevelopment\Labo7" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -140,6 +153,15 @@
       <workItem from="1795363194033" duration="928000" />
       <workItem from="1795371148200" duration="20013000" />
       <workItem from="1795463534539" duration="5902000" />
+      <workItem from="1795516512611" duration="1268000" />
+      <workItem from="1795522712142" duration="1675000" />
+      <workItem from="1795549822761" duration="4003000" />
+      <workItem from="1795593276334" duration="4031000" />
+      <workItem from="1795598624685" duration="1280000" />
+      <workItem from="1795689735787" duration="55000" />
+      <workItem from="1796144611330" duration="8680000" />
+      <workItem from="1796197831200" duration="10274000" />
+      <workItem from="1796218137167" duration="3999000" />
     </task>
     <servers />
   </component>
