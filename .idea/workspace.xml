@@ -5,32 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="acc31c26-de22-4142-a626-b2364dcc0610" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Labo10/mondriaan/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/mondriaan/style/bootstrap-grid.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/mondriaan/style/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening/image/cat.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening/image/cat1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening/image/cat2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening/image/cat3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening/image/cat4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening/style/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening1/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening1/style/bootstrap-grid.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening1/style/bootstrap-grid.min.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening1/style/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening2/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening2/style/bootstrap-grid.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/oefening2/style/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/persoonlijk home page/image/68d1858ea368bb8dbd4b4d5f241ece3c.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/persoonlijk home page/image/adeleleidje.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/persoonlijk home page/image/b76acec852af7bc40931592a5a07d1bd23a5705a1b396508.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/persoonlijk home page/image/p17810281_b_v8_ac.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/persoonlijk home page/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/persoonlijk home page/style/bootstrap-grid.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Labo10/persoonlijk home page/style/style.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/develop/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/develop/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labo10/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,8 +18,8 @@
       <list>
         <option value="tsconfig.json" />
         <option value="TypeScript File" />
-        <option value="HTML File" />
         <option value="CSS File" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -157,6 +133,7 @@
       <workItem from="1796732113060" duration="1585000" />
       <workItem from="1796754370096" duration="14348000" />
       <workItem from="1796803938594" duration="314000" />
+      <workItem from="1796804500160" duration="227000" />
     </task>
     <servers />
   </component>
