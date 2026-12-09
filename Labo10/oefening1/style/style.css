@@ -1,0 +1,11 @@
+div {
+    height: 200px;
+    border: 10px solid white;
+    box-sizing:border-box;
+}
+.light {
+    background-color:lightgray;
+}
+.dark {
+    background-color:darkgray;
+}
